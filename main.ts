@@ -50,7 +50,7 @@ throw 0;
 const u=()=>O('-')||O('+')?['u',a[i++][1],u()]:r();
 const y=()=>{let x=u();while(O('%')){i++;x=['p',x];}return x;};
 const m=b(b(b(b(b(y,'^'),'*/'),'+-'),'&'),'=<> < > <= >=');
-return m();
+const v=m();if(a[i])throw 0;return v;
 };
 const G=(n,a)=>{
 if(n[0]=='c'||n[0]=='g')a.push(n);
